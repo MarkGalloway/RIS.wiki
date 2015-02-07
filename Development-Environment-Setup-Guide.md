@@ -1,5 +1,6 @@
 ### Dependencies 
 On the local machine (if necessary):  
+Install Python 3.4.2    
 `$ easy_install pip`   
 `$ pip install virtualenv`   
 
