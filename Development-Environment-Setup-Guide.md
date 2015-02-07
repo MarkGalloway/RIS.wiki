@@ -2,7 +2,7 @@ On the local machine (if necessary):
 `$ easy_install pip`   
 `$ pip install virtualenv`   
 
-Pull the repo: 
+Pull the repo:   
 `$ git pull https://github.com/MarkGalloway/RIS/ ~/myLocation`  
 `$ cd ~/myLocation`   
 
