@@ -6,7 +6,7 @@ Pull the repo:
 `$ git pull https://github.com/MarkGalloway/RIS/ ~/myLocation`  
 `$ cd ~/myLocation`   
 
-Create the isolated python evironment: 
+Create the isolated python evironment:     
 `$ mkdir ~/env`  
 `$ mkdir ~/env/RIS`   
 `$ virtualenv -p /usr/local/bin/python3.4 ~/env/RIS`  
