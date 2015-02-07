@@ -7,7 +7,8 @@ Pull the repo:
 `$ cd ~/myLocation`   
 
 Create the isolated python evironment: 
-`$ mkdir ~/env $ mkdir ~/env/RIS`   
+`$ mkdir ~/env`  
+`$ mkdir ~/env/RIS`   
 `$ virtualenv -p /usr/local/bin/python3.4 ~/env/RIS`  
 `$ source ~/env/RIS/bin/activate`  
 `(RIS) $ pip install -r requirements.txt`
