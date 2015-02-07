@@ -9,11 +9,11 @@ Create virtual environment:
 
 Enter virtual environment and install libraries:   
 `source env/RIS/bin/activate`   
-`(RIS) pip install yolk3k`   
-`(RIS) pip install Flask`   
+`(RIS) $ pip install yolk3k`   
+`(RIS) $ pip install Flask`   
 
 Query for packages already installed:   
-`(RIS) yolk -l`   
+`(RIS) $ yolk -l`   
 
 Create the requirements.txt:   
 `(RIS) $ pip freeze > requirements.txt`   
