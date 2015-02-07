@@ -13,7 +13,7 @@ Create the isolated python evironment:
 `$ source ~/env/RIS/bin/activate`  
 `(RIS) $ pip install -r requirements.txt`
 
-Verify that packages have been installed: 
+Verify that packages have been installed:    
 `(RIS) $ yolk -l`   
 You should see something along the lines of...   
 Flask - 0.10.1  
