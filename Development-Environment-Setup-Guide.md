@@ -1,29 +1,31 @@
+### Dependencies 
 On the local machine (if necessary):  
 `$ easy_install pip`   
 `$ pip install virtualenv`   
 
-Pull the repo:   
+### Pull the repo:   
 `$ git pull https://github.com/MarkGalloway/RIS/ ~/myLocation`  
 `$ cd ~/myLocation`   
 
-Create the isolated python evironment:     
+### Create the isolated python environment:     
 `$ mkdir ~/env`  
 `$ mkdir ~/env/RIS`   
 `$ virtualenv -p /usr/local/bin/python3.4 ~/env/RIS`  
 `$ source ~/env/RIS/bin/activate`  
 `(RIS) $ pip install -r requirements.txt`
 
-Verify that packages have been installed:    
+### Verify that packages have been installed:    
 `(RIS) $ yolk -l`   
 You should see something along the lines of...   
 Flask - 0.10.1  
 Jinja2 - 2.7.3   
 etc..
 
-Test launching the local dev server:  
+### Test launching the local dev server:  
 `(RIS) $ python hello.py`   
 You should see a message saying that the server is running.  
 Navigate to http://127.0.0.1:5000/ and see if it displays.
 
+### Cleanup
 Done working for the day? Either close the terminal or deactivate virtual env   
 `(RIS) $ deactivate`
