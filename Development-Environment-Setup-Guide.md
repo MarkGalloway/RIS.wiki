@@ -28,5 +28,5 @@ You should see a message saying that the server is running.
 Navigate to http://127.0.0.1:5000/ and see if it displays.
 
 ### Cleanup
-Done working for the day? Either close the terminal or deactivate virtual env   
+Done working for the day? Either close the terminal or deactivate virtualenv   
 `(RIS) $ deactivate`
