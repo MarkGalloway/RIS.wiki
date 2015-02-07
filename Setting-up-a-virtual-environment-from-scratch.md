@@ -3,16 +3,18 @@ Dependencies, if necessary:
 `$ pip virtualenv`  
 
 Create virtual environment:  
-`$ mkdir ~/virtenv`  
-`$ mkdir ~/virtenv/RIS`  
-`$ virtualenv -p /usr/local/bin/python3.4 virt_env/RIS`  
+`$ mkdir ~/env`  
+`$ mkdir ~/env/RIS`  
+`$ virtualenv -p /usr/local/bin/python3.4 env/RIS`  
 
 Enter virtual environment and install libraries:   
-`source virt_env/RIS/bin/activate`   
+`source env/RIS/bin/activate`   
 `(RIS) pip install yolk`   
 `(RIS) pip install Flask`   
 
 Create the requirements.txt:   
 `(RIS) $ pip freeze > requirements.txt`   
 
+Finally:   
+`(RIS) $ deactivate`   
 
