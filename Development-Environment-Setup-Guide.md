@@ -22,6 +22,11 @@ Flask - 0.10.1
 Jinja2 - 2.7.3   
 etc..
 
+### Install MySql 
+I installed on OSX: `homebrew install mysql`
+On Linux: `sudo apt-get install mysql`  (i think)  
+This is where things could get dicey... make sure you get 5.6.23
+
 ### Test launching the local dev server:  
 `(RIS) $ python hello.py`   
 You should see a message saying that the server is running.  
