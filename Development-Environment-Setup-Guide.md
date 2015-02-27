@@ -23,7 +23,7 @@ Jinja2 - 2.7.3
 etc..
 
 ### Install MySql 
-I installed on OSX: `homebrew install mysql`
+I installed on OSX: `homebrew install mysql`    
 On Linux: `sudo apt-get install mysql`  (i think)  
 This is where things could get dicey... make sure you get 5.6.23
 
