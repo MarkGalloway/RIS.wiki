@@ -22,11 +22,16 @@ Flask - 0.10.1
 Jinja2 - 2.7.3   
 etc..
 
+
+
+
 ### Install MySql 
-I installed on OSX: `homebrew install mysql`    
+~~I installed on OSX: `homebrew install mysql`    
 On Linux: `$ sudo apt-get install mysql-server mysql-client`  (i think)   
 (Linux: If issues installing SQL-Alchemy... might need `$ apt-get installlibmysqlclient15-dev`   
-This is where things could get dicey... make sure you get 5.6.23
+This is where things could get dicey... make sure you get 5.6.23~~   
+Try this: `pip install mysql-connector-python --allow-external mysql-connector-python`  
+It may not be necessary, may already be installed
 
 ### Test launching the local dev server:  
 `(RIS) $ python hello.py`   
