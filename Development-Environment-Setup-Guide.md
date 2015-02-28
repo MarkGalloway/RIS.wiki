@@ -24,7 +24,7 @@ etc..
 
 ### Install MySql 
 I installed on OSX: `homebrew install mysql`    
-On Linux: `sudo apt-get install mysql`  (i think)  
+On Linux: `$ sudo apt-get install mysql-server mysql-client`  (i think)  
 This is where things could get dicey... make sure you get 5.6.23
 
 ### Test launching the local dev server:  
