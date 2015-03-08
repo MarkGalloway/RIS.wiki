@@ -15,6 +15,15 @@ Install Python 3.4.2
 `$ source ~/env/RIS/bin/activate`  
 `(RIS) $ pip install -r requirements.txt`
 
+*Colin*: When I did this I got
+```
+Collecting mysql-connector-python==2.0.3 (from -r requirements.txt (line 8))
+  Could not find any downloads that satisfy the requirement mysql-connector-python==2.0.3 (from -r requirements.txt (line 8))
+  Some externally hosted files were ignored as access to them may be unreliable (use --allow-external mysql-connector-python to allow).
+  No distributions at all found for mysql-connector-python==2.0.3 (from -r requirements.txt (line 8))
+```
+I just had to run `pip install mysql-connector-python --allow-external mysql-connector-python` from the next section, and then this step again and it worked.
+
 ### Verify that packages have been installed:    
 `(RIS) $ yolk -l`   
 You should see something along the lines of...   
